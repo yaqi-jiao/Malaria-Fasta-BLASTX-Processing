@@ -1,0 +1,5 @@
+#queryName	queryLength	firstQueryPos	lastQueryPos	hitName	hitLength	firstHitPos	lastHitPos	frame	hitDescription	numberOfHits	coverage	identity	evalue	score	hspLength	relIdentity
+2701_g	1881	1	1806	Q7RHP3	516	1	516	+1	GAF domain protein	10	1.18	256	2e-110	405	608	0.43
+2702_g	1383	1	1380	Q7RHP2	553	57	553	+1	Putative uncharacterized protein PY03942 	27	0.93	259	4e-134	483	512	0.51
+2703_g	435	31	429	Q4Z126	111	9	105	+1	Putative uncharacterized protein	3	1.20	38	2e-09	66	133	0.29
+2704_g	543	1	540	Q8I1Q2	187	1	187	+1	Bet3 transport protein, putative	30	1.00	154	2e-72	276	187	0.83
